@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensajería - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="mis-citas.html">Citas</a></li>
+                <li><a href="chat.html">Mensajes</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <main style="display: grid; grid-template-columns: 300px 1fr; gap: 1.5rem;">
+        <!-- Lista de conversaciones -->
+        <div class="card">
+            <h3>Conversaciones</h3>
+            <div style="margin-top: 1rem;">
+                <div class="chat-item" style="padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 0.5rem; cursor: pointer; background: var(--secondary);">
+                    <h4>Taller A</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Último mensaje: "Confirmación de cita recibida"</p>
+                </div>
+                <div class="chat-item" style="padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 0.5rem; cursor: pointer;">
+                    <h4>Taller B</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-light);">Último mensaje: "¿Disponibilidad para mañana?"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat activo -->
+        <div class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h3>Chat con Taller A</h3>
+                <span class="badge badge-success">En línea</span>
+            </div>
+
+            <div style="height: 400px; overflow-y: auto; margin-bottom: 1rem; padding: 1rem; background: var(--secondary); border-radius: var(--radius);">
+                <div style="margin-bottom: 0.5rem;">
+                    <p style="background: var(--white); padding: 0.75rem; border-radius: 8px; max-width: 70%; display: inline-block;">Hola, necesito ayuda con el diagnóstico OBD-II de mi Corolla.</p>
+                </div>
+                <div style="margin-bottom: 0.5rem; text-align: right;">
+                    <p style="background: var(--primary); color: var(--white); padding: 0.75rem; border-radius: 8px; max-width: 70%; display: inline-block; margin-left: auto;">Entendido, revisaremos los códigos de error.</p>
+                </div>
+                <div style="margin-bottom: 0.5rem;">
+                    <p style="background: var(--white); padding: 0.75rem; border-radius: 8px; max-width: 70%; display: inline-block;">¿Qué códigos detectaron?</p>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 0.5rem;">
+                <input type="text" placeholder="Escribir mensaje..." style="flex: 1; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+                <button class="btn btn-primary" style="padding: 0.75rem 1.5rem;">Enviar</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial de Lecturas OBD - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="mis-vehiculos.html">Volver a Vehículos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div style="margin-bottom: 2rem;">
+            <h2>Historial de Lecturas OBD-II: ABC-123</h2>
+            <p>Monitoreo de parámetros críticos del motor.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+            <div class="card" style="text-align: center;">
+                <h4>RPM Actual</h4>
+                <p style="font-size: 2rem; color: var(--primary); font-weight: bold;">850</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h4>Temperatura</h4>
+                <p style="font-size: 2rem; color: var(--success); font-weight: bold;">92°C</p>
+            </div>
+            <div class="card" style="text-align: center;">
+                <h4>Carga Motor</h4>
+                <p style="font-size: 2rem; color: var(--text); font-weight: bold;">15%</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Registros de Códigos de Error (DTC)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Código</th>
+                        <th>Descripción</th>
+                        <th>Severidad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>12/11/2026 14:30</td>
+                        <td><strong>P0300</strong></td>
+                        <td>Fallo de encendido en cilindros aleatorios</td>
+                        <td><span class="badge badge-error">Alta</span></td>
+                    </tr>
+                    <tr>
+                        <td>05/11/2026 09:15</td>
+                        <td><strong>P0420</strong></td>
+                        <td>Eficiencia del sistema catalizador por debajo del umbral</td>
+                        <td><span class="badge badge-warning">Media</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+</body>
+</html>

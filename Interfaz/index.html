@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoMotor - Gestión OBD-II y Talleres</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <a href="./index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="./catalogo.html">Talleres</a></li>
+                <li><a href="./index.html#servicios">Servicios</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="./login.html" class="btn btn-outline">Iniciar Sesión</a>
+            <a href="./registro.html" class="btn btn-primary">Registrarse</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="text-align: center; padding: 4rem 0;">
+            <h1>Cuidado Inteligente para su Vehículo</h1>
+            <p>Conecte su OBD-II, monitoree su motor y encuentre los mejores talleres autorizados.</p>
+            <form action="./catalogo.html" method="GET" style="margin-top: 2rem; display: flex; justify-content: center;">
+                <input type="text" name="q" placeholder="Buscar taller por nombre o servicio..." style="width: 50%; max-width: 400px; padding: 0.75rem; border-radius: 8px 0 0 8px; border: 1px solid #ccc;">
+                <button type="submit" class="btn btn-primary" style="border-radius: 0 8px 8px 0; padding: 0.75rem 2rem;">Buscar</button>
+            </form>
+        </section>
+
+        <section id="servicios" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <div class="card">
+                <h3>Diagnóstico OBD-II</h3>
+                <p>Lectura de códigos de error, RPM y temperatura en tiempo real directamente desde su vehículo.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="./login.html" class="btn btn-outline" style="font-size: 0.85rem;">Conectar Vehículo</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Red de Talleres</h3>
+                <p>Acceda a talleres calificados y comparta su historial de diagnóstico para reparaciones precisas.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="./catalogo.html" class="btn btn-outline" style="font-size: 0.85rem;">Ver Talleres</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Gestión de Citas</h3>
+                <p>Agende servicios desde la plataforma y mantenga el control de su mantenimiento preventivo.</p>
+                <div style="margin-top: 1rem;">
+                    <a href="./agendamiento.html" class="btn btn-outline" style="font-size: 0.85rem;">Agendar Cita</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II. Todos los derechos reservados.</p>
+        <p>Expertos en diagnóstico automotriz digital.</p>
+    </footer>
+
+    <script src="./js/auth.js"></script>
+</body>
+</html>

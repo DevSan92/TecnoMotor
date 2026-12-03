@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Citas - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="citas-taller.html">Citas</a></li>
+                <li><a href="historial-taller.html">Historial</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="margin-bottom: 2rem;">
+            <h2>Solicitudes de Citas</h2>
+            <p>Revise y gestione las citas solicitadas por propietarios.</p>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <div>
+                <button class="btn btn-outline" onclick="filterAppointments('all')">Todas</button>
+                <button class="btn btn-outline" onclick="filterAppointments('pending')" style="margin-left: 0.5rem;">Pendientes</button>
+                <button class="btn btn-outline" onclick="filterAppointments('confirmed')" style="margin-left: 0.5rem;">Confirmadas</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Vehículo</th>
+                        <th>Fecha/Hora</th>
+                        <th>Servicios</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Pérez</td>
+                        <td>ABC-123</td>
+                        <td>15/12/2023 - 10:00 AM</td>
+                        <td>Diagnóstico OBD-II</td>
+                        <td><span class="badge badge-warning">Pendiente</span></td>
+                        <td>
+                            <button class="btn btn-primary" style="padding: 0.25rem 0.75rem;" onclick="acceptAppointment(1)">Aceptar</button>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);" onclick="cancelAppointment(1)">Rechazar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>María García</td>
+                        <td>XYZ-789</td>
+                        <td>16/12/2023 - 14:30 PM</td>
+                        <td>Cambio de Aceite</td>
+                        <td><span class="badge badge-warning">Pendiente</span></td>
+                        <td>
+                            <button class="btn btn-primary" style="padding: 0.25rem 0.75rem;" onclick="acceptAppointment(2)">Aceptar</button>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);" onclick="cancelAppointment(2)">Rechazar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+
+    <script>
+        function filterAppointments(status) {
+            const rows = document.querySelectorAll('tbody tr');
+            rows.forEach(row => {
+                const badge = row.querySelector('.badge');
+                if (status === 'all' || (badge && badge.textContent.includes(status))) {
+                    row.style.display = 'table-row';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        }
+        
+        function acceptAppointment(id) {
+            if (confirm('¿Aceptar esta cita?')) {
+                alert('Cita aceptada con éxito');
+                // Aquí iría la actualización del estado
+            }
+        }
+        
+        function cancelAppointment(id) {
+            if (confirm('¿Rechazar esta cita?')) {
+                alert('Cita rechazada');
+                // Aquí iría la actualización del estado
+            }
+        }
+    </script>
+</body>
+</html>

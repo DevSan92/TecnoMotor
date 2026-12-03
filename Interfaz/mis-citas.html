@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Citas - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="mis-vehiculos.html">Vehículos</a></li>
+                <li><a href="mis-citas.html">Citas</a></li>
+                <li><a href="autorizaciones.html">Autorizaciones</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="margin-bottom: 2rem;">
+            <h2>Mis Citas Programadas</h2>
+            <p>Seguimiento de sus citas pendientes y confirmadas.</p>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <div>
+                <button class="btn btn-outline" onclick="filterAppointments('all')">Todas</button>
+                <button class="btn btn-outline" onclick="filterAppointments('pending')" style="margin-left: 0.5rem;">Pendientes</button>
+                <button class="btn btn-outline" onclick="filterAppointments('confirmed')" style="margin-left: 0.5rem;">Confirmadas</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Taller</th>
+                        <th>Fecha/Hora</th>
+                        <th>Servicios</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="appointments-table">
+                    <tr>
+                        <td><strong>Taller A</strong></td>
+                        <td>15/12/2023 - 10:00 AM</td>
+                        <td>Diagnóstico OBD-II</td>
+                        <td><span class="badge badge-warning">Pendiente</span></td>
+                        <td>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem;" onclick="cancelAppointment(1)">Cancelar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Taller B</strong></td>
+                        <td>16/12/2023 - 14:30 PM</td>
+                        <td>Cambio de Aceite, Inspección</td>
+                        <td><span class="badge badge-success">Confirmada</span></td>
+                        <td>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem;" onclick="viewAppointment(2)">Detalles</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+
+    <script>
+        function filterAppointments(status) {
+            const rows = document.querySelectorAll('#appointments-table tbody tr');
+            rows.forEach(row => {
+                const badge = row.querySelector('.badge');
+                if (status === 'all' || (badge && badge.textContent.includes(status))) {
+                    row.style.display = 'table-row';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        }
+        
+        function cancelAppointment(id) {
+            if (confirm('¿Cancelar esta cita?')) {
+                alert('Cita cancelada con éxito');
+                // Aquí iría la llamada a la API
+            }
+        }
+        
+        function viewAppointment(id) {
+            alert('Mostrando detalles de la cita ID: ' + id);
+            // Aquí iría la navegación a la página de detalles
+        }
+    </script>
+</body>
+</html>

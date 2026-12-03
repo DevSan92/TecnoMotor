@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Vehículos - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="dashboard-propietario.html">Resumen</a></li>
+                <li><a href="mis-vehiculos.html">Vehículos</a></li>
+                <li><a href="mis-citas.html">Citas</a></li>
+                <li><a href="autorizaciones.html">Autorizaciones OBD</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2>Mis Vehículos Registrados</h2>
+            <a href="registro-vehiculo.html" class="btn btn-primary">+ Añadir Vehículo</a>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Placa</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th>Año</th>
+                        <th>Estado OBD</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ABC-123</strong></td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>2020</td>
+                        <td><span class="badge badge-success">Conectado</span></td>
+                        <td>
+                            <a href="historial-obd.html?id=1" class="btn btn-outline" style="padding: 0.25rem 0.75rem;">Ver Datos</a>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);">Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>XYZ-789</strong></td>
+                        <td>Mazda</td>
+                        <td>CX-5</td>
+                        <td>2022</td>
+                        <td><span class="badge badge-warning">Sin Conexión</span></td>
+                        <td>
+                            <a href="historial-obd.html?id=2" class="btn btn-outline" style="padding: 0.25rem 0.75rem;">Ver Datos</a>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+</body>
+</html>

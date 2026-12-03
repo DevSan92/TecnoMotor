@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Usuarios - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="usuarios-admin.html">Usuarios</a></li>
+                <li><a href="auditoria.html">Auditoría</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="margin-bottom: 2rem;">
+            <h2>Gestión de Usuarios del Sistema</h2>
+            <p>Administre cuentas de propietarios y talleres.</p>
+        </div>
+
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+            <input type="text" placeholder="Buscar usuario..." style="flex: 1; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <select style="padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+                <option>Rol</option>
+                <option>Propietario</option>
+                <option>Taller</option>
+                <option>Administrador</option>
+            </select>
+            <button class="btn btn-primary" style="padding: 0.75rem 2rem;">Filtrar</button>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Rol</th>
+                        <th>Estado</th>
+                        <th>Último Acceso</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan Pérez</td>
+                        <td>juan@propietario.com</td>
+                        <td>Propietario</td>
+                        <td><span class="badge badge-success">Activo</span></td>
+                        <td>15/12/2023 10:00</td>
+                        <td>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem;">Editar</button>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);">Suspender</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Taller A</td>
+                        <td>taller@a.com</td>
+                        <td>Taller</td>
+                        <td><span class="badge badge-success">Activo</span></td>
+                        <td>15/12/2023 14:30</td>
+                        <td>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem;">Editar</button>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);">Suspender</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Admin Sistema</td>
+                        <td>admin@tecnomotor.com</td>
+                        <td>Administrador</td>
+                        <td><span class="badge badge-success">Activo</span></td>
+                        <td>15/12/2023 09:00</td>
+                        <td>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem;">Editar</button>
+                            <button class="btn btn-outline" style="padding: 0.25rem 0.75rem; border-color: var(--error); color: var(--error);">Suspender</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+</body>
+</html>

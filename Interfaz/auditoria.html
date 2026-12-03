@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auditoría del Sistema - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="usuarios-admin.html">Usuarios</a></li>
+                <li><a href="auditoria.html">Auditoría</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="margin-bottom: 2rem;">
+            <h2>Registro de Auditoría del Sistema</h2>
+            <p>Seguimiento de acciones críticas y accesos para seguridad.</p>
+        </div>
+
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+            <input type="text" placeholder="Buscar acción..." style="flex: 1; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <select style="padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+                <option>Severidad</option>
+                <option>Información</option>
+                <option>Advertencia</option>
+                <option>Error</option>
+            </select>
+            <button class="btn btn-primary" style="padding: 0.75rem 2rem;">Filtrar</button>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha/Hora</th>
+                        <th>Usuario</th>
+                        <th>Acción</th>
+                        <th>Módulo</th>
+                        <th>Severidad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>15/12/2023 09:15:32</td>
+                        <td>Admin Sistema</td>
+                        <td>Acceso fallido</td>
+                        <td>Autenticación</td>
+                        <td><span class="badge badge-error">Error</span></td>
+                    </tr>
+                    <tr>
+                        <td>15/12/2023 09:20:15</td>
+                        <td>Juan Pérez</td>
+                        <td>Consulta OBD-II</td>
+                        <td>OBD</td>
+                        <td><span class="badge badge-success">Información</span></td>
+                    </tr>
+                    <tr>
+                        <td>15/12/2023 09:25:44</td>
+                        <td>Sistema</td>
+                        <td>Token expirado</td>
+                        <td>Autenticación</td>
+                        <td><span class="badge badge-warning">Advertencia</span></td>
+                    </tr>
+                    <tr>
+                        <td>15/12/2023 09:30:11</td>
+                        <td>Taller A</td>
+                        <td>Nueva Cita Aceptada</td>
+                        <td>Citas</td>
+                        <td><span class="badge badge-success">Información</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talleres - TecnoMotor</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">TecnoMotor</a>
+        <nav>
+            <ul>
+                <li><a href="catalogo.html">Talleres</a></li>
+                <li><a href="index.html#servicios">Servicios</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline">Iniciar Sesión</a>
+            <a href="registro.html" class="btn btn-primary">Registrarse</a>
+        </div>
+    </header>
+
+    <main>
+        <div style="margin-bottom: 2rem;">
+            <h2>Buscar Talleres Autorizados</h2>
+            <p>Encuentre talleres certificados para atender su vehículo OBD-II.</p>
+        </div>
+
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+            <input type="text" placeholder="Nombre del taller..." style="flex: 1; padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+            <select style="padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius);">
+                <option>Servicio</option>
+                <option>Cambio de Aceite</option>
+                <option>Diagnóstico OBD-II</option>
+                <option>Frenos</option>
+                <option>Mantenimiento General</option>
+            </select>
+            <button class="btn btn-primary" style="padding: 0.75rem 2rem;">Filtrar</button>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+            <div class="card">
+                <h3>Taller A</h3>
+                <p><strong>Calificación:</strong> 4.8 ★ (12 reseñas)</p>
+                <p><strong>Especialidad:</strong> Diagnóstico OBD-II y Mantenimiento</p>
+                <p><strong>Dirección:</strong> Av. Principal 123, Ciudad</p>
+                <div style="margin-top: 1rem;">
+                    <a href="detalle-taller.html" class="btn btn-outline" style="width: 100%;">Ver Perfil</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Taller B</h3>
+                <p><strong>Calificación:</strong> 4.5 ★ (8 reseñas)</p>
+                <p><strong>Especialidad:</strong> Mecánica General y Frenos</p>
+                <p><strong>Dirección:</strong> Calle Secundaria 456, Ciudad</p>
+                <div style="margin-top: 1rem;">
+                    <a href="detalle-taller.html" class="btn btn-outline" style="width: 100%;">Ver Perfil</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Taller C</h3>
+                <p><strong>Calificación:</strong> 4.7 ★ (15 reseñas)</p>
+                <p><strong>Especialidad:</strong> Servicio Rápido y Urgencias</p>
+                <p><strong>Dirección:</strong> Avenida Central 789, Ciudad</p>
+                <div style="margin-top: 1rem;">
+                    <a href="detalle-taller.html" class="btn btn-outline" style="width: 100%;">Ver Perfil</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TecnoMotor OBD-II.</p>
+    </footer>
+</body>
+</html>
